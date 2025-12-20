@@ -23,7 +23,7 @@ const Register = () => {
           {/* Header */}
           <div className="text-center">
             <h1 className="font-cursive text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600 mb-2">
-              AbleSpace
+              TaskFlow
             </h1>
             <p className="text-gray-600 text-sm">Create your account to get started</p>
           </div>
