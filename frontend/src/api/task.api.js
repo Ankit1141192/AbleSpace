@@ -19,3 +19,4 @@ export const deleteTask = async (id) => {
   const res = await api.delete(`/tasks/${id}`);
   return res.data;
 };
+

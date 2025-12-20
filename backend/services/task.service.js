@@ -11,3 +11,8 @@ exports.updateTask = async (id, data) => {
 exports.getTasks = async (filters) => {
   return Task.find(filters).populate("assignedToId", "name email");
 };
+
+/* ✅ DELETE TASK */
+exports.deleteTask = async (id) => {
+  return Task.findByIdAndDelete(id);
+};

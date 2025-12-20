@@ -1,11 +1,14 @@
-const router = require("express").Router();
+const express = require("express");
+const router = express.Router();
+const TaskController = require("../controllers/task.controller");
 const auth = require("../middlewares/auth.middleware");
-const controller = require("../controllers/task.controller");
 
-router.use(auth);
+// Existing
+router.post("/", auth, TaskController.createTask);
+router.get("/", auth, TaskController.getTasks);
+router.put("/:id", auth, TaskController.updateTask);
 
-router.post("/", controller.createTask);
-router.get("/", controller.getTasks);
-router.put("/:id", controller.updateTask);
+// ✅ ADD THIS
+router.delete("/:id", auth, TaskController.deleteTask);
 
 module.exports = router;
